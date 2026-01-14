@@ -1,0 +1,79 @@
+body {
+    background-color: #0c0032;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    width: 95%;
+    max-width: 800px;
+    text-align: center;
+    border: 3px solid #c19a6b;
+    padding: 30px;
+    border-radius: 20px;
+    background: radial-gradient(circle, #190061 0%, #0c0032 100%);
+}
+
+h1 { color: #ffd700; margin: 0; text-transform: uppercase; }
+.subtitle { color: #fff; margin-bottom: 10px; font-weight: 300; }
+
+.score-board {
+    background: rgba(255, 215, 0, 0.1);
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #c19a6b;
+}
+
+#question-container {
+    background-color: #000;
+    border: 2px solid #c19a6b;
+    padding: 25px;
+    margin: 20px 0;
+    font-size: 1.4rem;
+    border-radius: 50px;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.option-btn {
+    background: #000;
+    color: #fff;
+    border: 1px solid #c19a6b;
+    padding: 18px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 30px;
+    text-align: left;
+    padding-left: 30px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.option-btn:hover {
+    background: #c19a6b;
+    color: #000;
+}
+
+.lifelines { margin-top: 30px; }
+.lifelines button {
+    margin: 5px;
+    padding: 12px 25px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+#btn-50 { background: #ffd700; color: #000; }
+#btn-50:disabled { background: #444; color: #888; }

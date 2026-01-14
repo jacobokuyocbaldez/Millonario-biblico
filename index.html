@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia Bíblica Extrema</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Trivia Bíblica</h1>
+            <h2 class="subtitle">Modo Desafío Total</h2>
+            <div class="score-board">
+                <span>Puntos: <b id="current-score">0</b></span> | 
+                <span>Récord: <b id="high-score">0</b></span>
+            </div>
+            <div id="status">Pregunta 1 de 100</div>
+        </header>
+
+        <div id="question-container">
+            <p id="question-text">Cargando pregunta...</p>
+        </div>
+
+        <div class="options-grid">
+            <button class="option-btn" onclick="checkAnswer(0)"></button>
+            <button class="option-btn" onclick="checkAnswer(1)"></button>
+            <button class="option-btn" onclick="checkAnswer(2)"></button>
+            <button class="option-btn" onclick="checkAnswer(3)"></button>
+        </div>
+
+        <div class="lifelines">
+            <button id="btn-50" onclick="use5050()">Comodín 50:50</button>
+            <button id="btn-reset" onclick="resetHighScore()" style="background: #ff4d4d; color: white;">Borrar Récord</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
